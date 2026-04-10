@@ -1,0 +1,3 @@
+enum PasswordTypeEnum {
+  pin, standard
+}
